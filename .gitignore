@@ -1,0 +1,8 @@
+# Ignore RStudio workspace (user files, project work)
+workspace/
+
+# Ignore persisted R packages
+r_packages/
+
+# Ignore the IBM DB2 ODBC/CLI driver tarball (binary)
+docker/rstudio/*.tar.gz
